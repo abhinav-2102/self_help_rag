@@ -1,0 +1,18 @@
+{
+  "input_records": 651,
+  "invalid_records": 0,
+  "empty_records": 0,
+  "repeated_lines_detected": 0,
+  "repeated_lines_removed": 0,
+  "duplicate_records_removed": 0,
+  "empty_after_cleaning": 0,
+  "empty_chunks_removed": 0,
+  "oversized_chunks": 0,
+  "possible_duplicate_chunks": 0,
+  "book_name": "Atomic habits ( PDFDrive )",
+  "valid_records_after_cleaning": 651,
+  "output_chunks": 651,
+  "chunk_size_tokens": 500,
+  "chunk_overlap_tokens": 100,
+  "token_encoding": "cl100k_base"
+}

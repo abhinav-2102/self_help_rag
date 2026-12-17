@@ -1,0 +1,18 @@
+{
+  "input_records": 2164,
+  "invalid_records": 0,
+  "empty_records": 0,
+  "repeated_lines_detected": 32,
+  "repeated_lines_removed": 1352,
+  "duplicate_records_removed": 0,
+  "empty_after_cleaning": 0,
+  "empty_chunks_removed": 0,
+  "oversized_chunks": 0,
+  "possible_duplicate_chunks": 0,
+  "book_name": "Bhagavad-gita-As-It-Is",
+  "valid_records_after_cleaning": 2164,
+  "output_chunks": 2165,
+  "chunk_size_tokens": 500,
+  "chunk_overlap_tokens": 100,
+  "token_encoding": "cl100k_base"
+}
